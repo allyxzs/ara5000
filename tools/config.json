@@ -1,0 +1,33 @@
+{
+ "n": 5000,
+ "name": "2D Animation Planner",
+ "function": "Local 2d animation planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#80ffdb",
+ "layout": "reel",
+ "port": 50000,
+ "defaults": [
+  20.0,
+  5.0,
+  1.0,
+  6.0
+ ],
+ "result": [
+  15.0,
+  2.5,
+  11.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned animated scenes",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"22\" y=\"34\" width=\"52\" height=\"40\" rx=\"8\" fill=\"none\" stroke=\"#80ffdb\" stroke-width=\"6\"/><rect x=\"46\" y=\"46\" width=\"52\" height=\"40\" rx=\"8\" fill=\"#80ffdb\" opacity=\"0.35\"/><path d=\"M30 94 h60\" stroke=\"#80ffdb\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
