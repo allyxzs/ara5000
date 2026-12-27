@@ -1,0 +1,10 @@
+name: ara5000
+version: 0.1.0
+authors:
+  - allyxzs
+description: "2D Animation Planner — Local 2d animation planner with goals, tasks, deadlines and on-device reminders (ARA 5000, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5000:
+    main: src/main.cr
